@@ -1,0 +1,27 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group
+        android:translateX="14"
+        android:translateY="14">
+        <!-- Main Cheese Wedge -->
+        <path
+            android:fillColor="#FFD700"
+            android:pathData="M10,70 L70,70 L70,10 L10,70 Z" />
+        <!-- Holes in the cheese -->
+        <path
+            android:fillColor="#F4D03F"
+            android:pathData="M30,60 m-5,0 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0" />
+        <path
+            android:fillColor="#F4D03F"
+            android:pathData="M50,65 m-4,0 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0" />
+        <path
+            android:fillColor="#F4D03F"
+            android:pathData="M60,45 m-6,0 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0" />
+        <path
+            android:fillColor="#F4D03F"
+            android:pathData="M62,25 m-3,0 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0" />
+    </group>
+</vector>
