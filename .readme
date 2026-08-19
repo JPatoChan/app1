@@ -1,0 +1,31 @@
+# Cheese Board
+
+Cheese Board is a small Android fidget app built with Kotlin. It was created as a hands-on project for practicing interactive UI behavior, touch controls, and Android development.
+
+## Features
+
+* Draggable cheese that can be moved around the screen
+* Slider control that changes the size of a cheese element
+* Interactive button that displays a playful "WTF Cheese" message
+* Custom loading screen
+* Simple touch-based and visual interactions
+
+## Built With
+
+* Kotlin
+* Android Studio
+* Android UI components
+
+## What I Practiced
+
+This project helped me practice:
+
+* Building interactive Android interfaces
+* Handling user input and touch interactions
+* Updating UI elements dynamically
+* Working with sliders and draggable components
+* Organizing a small Kotlin Android project
+
+## Status
+
+This is a small experimental project built for learning and continued Android development practice.
